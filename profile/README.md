@@ -2,7 +2,7 @@
 
 **Certainty for your operations.**
 
-Pumps that run dry, cold rooms that drift, machines that waste power when nobody is there: most of what a site loses, nobody sees. SiliconWit helps you see it, act on it in time, and prove what it saved.
+Pumps that run dry, cold rooms that drift, machines that waste power when nobody is there: most of what a site loses, nobody sees. [SiliconWit](https://siliconwit.com) helps you see it, act on it in time, and prove what it saved.
 
 ## 📡 Measure. Act. Prove.
 
