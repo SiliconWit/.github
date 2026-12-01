@@ -19,9 +19,19 @@ Your readings are yours. We do not sell, share or publish them.
 - [Site survey](https://siliconwit.com/site-survey/): our engineers measure your site and show what it loses each month, before you commit to anything.
 - [Training](https://siliconwit.com/training/): short, practical days on alarms, records, energy and water for the people who run sites.
 
-## 📚 The engineering behind it
+## 📚 Learn: the engineering behind it
 
-Open lessons, simulators and builds in mechatronics, electronics, control and machines, for engineers and technicians, at [siliconwit.com/learn](https://siliconwit.com/learn/). We also publish our [research](https://siliconwit.com/research/) openly, and the tools in this organization are open for you to use and contribute to.
+Behind every machine, device and reading there is a sensor, a circuit, a program and some mathematics. Learn the part you need, one short idea at a time, at [siliconwit.com/learn](https://siliconwit.com/learn/).
+
+- **Courses** in electronics, embedded systems, mechanics and mathematics.
+- **Paths** named for the job they prepare you for, with what to learn and in what order.
+- **Simulators** to try an idea before you build it.
+
+## 🛠️ Build: something that works, and keep it working
+
+Each project at [siliconwit.com/build](https://siliconwit.com/build/) starts from something you want to make and ends with it working: a water tank monitor, a weather station, a machine condition monitor and more. Many send their readings over MQTT to a broker you run, or to [siliconwit.io](https://siliconwit.io), so you can check them from anywhere. Make one build, or follow a track that grows it into a full system.
+
+We also publish our [research](https://siliconwit.com/research/) openly, and the tools in this organization are open for you to use and contribute to.
 
 ## 🔗 Connect With Us
 
