@@ -1,36 +1,31 @@
 # <img src="https://github.com/SiliconWit/.github/blob/master/images/SiliconWit_logo_boarder.png" alt="SiliconWit Logo" width="60" height="60"> Welcome to SiliconWit
 
-SiliconWit helps you turn engineering ideas into working systems. We make practical, project based education and the tools to deploy it available to anyone, regardless of where they are or what they can afford.
+**Certainty for your operations.**
 
-Most learning stops at theory, and most deployed devices go quiet the moment they ship. We close both gaps. You build real skills on [SiliconWit.com](https://siliconwit.com), then take finished projects live on [SiliconWit.io](https://siliconwit.io), where they stream data, raise alerts, and keep running on their own.
+Pumps that run dry, cold rooms that drift, machines that waste power when nobody is there: most of what a site loses, nobody sees. SiliconWit helps you see it, act on it in time, and prove what it saved.
 
-## 📚 Learn and Build, at [siliconwit.com](https://siliconwit.com)
+## 📡 Measure. Act. Prove.
 
-Free, project based courses in mechatronics, embedded systems, electronics, PCB design, and IoT.
+- **Measure.** The meter or sensor that fits the question: power, flow, level, temperature, vibration.
+- **Act.** Alerts and rules that reach the right person in time, and switch things where you allow it.
+- **Prove.** A monthly record with the numbers behind each decision, ready for the owner, the auditor or the bank.
 
-- Finish each course with a real, functioning system, not just notes for an exam.
-- Learn by building hardware and software that actually runs.
-- Open access from anywhere, with no paywall standing between you and the skills.
+Your readings are yours. We do not sell, share or publish them.
 
-## 📡 Deploy and Operate, at [siliconwit.io](https://siliconwit.io)
+## 🧭 Where to find us
 
-A connected operations platform that turns raw device data into decisions, so your operation stays under control even when you are not there.
+- [siliconwit.io](https://siliconwit.io): where your sites, rules and monthly records live. Fit your own devices, or sign in to the ones we fitted.
+- [store.siliconwit.io](https://store.siliconwit.io): meters and sensors that arrive already working.
+- [Site survey](https://siliconwit.com/site-survey/): our engineers measure your site and show what it loses each month, before you commit to anything.
+- [Training](https://siliconwit.com/training/): short, practical days on alarms, records, energy and water for the people who run sites.
 
-- See everything in real time. Live dashboards for your assets over MQTT, CoAP, and HTTP, across WiFi, cellular, and LoRaWAN.
-- Catch problems early. Get alerts by email, SMS, Slack, Discord, or webhook the moment readings drift, before small issues become downtime.
-- Act from anywhere. Toggle relays, adjust settings, and trigger automated responses remotely, with approval steps for critical changes.
-- Understand the why. AI anomaly detection and trend forecasting surface patterns you would otherwise miss.
+## 📚 The engineering behind it
 
-Start free, and grow as your needs grow.
-
-## ✨ Also Worth a Look
-
-- **Research:** open publications sharing our discoveries across engineering, computing, and science.
-- **Product Development:** open source tools, simulators, and connected hardware you can use and contribute to, spanning Mechanical CAD, PCB design, embedded programming, web and app development, and modeling and simulation.
+Open lessons, simulators and builds in mechatronics, electronics, control and machines, for engineers and technicians, at [siliconwit.com/learn](https://siliconwit.com/learn/). We also publish our [research](https://siliconwit.com/research/) openly, and the tools in this organization are open for you to use and contribute to.
 
 ## 🔗 Connect With Us
 
-- Main Website: [siliconwit.com](https://siliconwit.com)
+- Website: [siliconwit.com](https://siliconwit.com)
 - LinkedIn: [SiliconWit on LinkedIn](https://www.linkedin.com/company/siliconwit)
 - Discord: [Join Us](https://discord.gg/Qv2qguMJwK)
 - YouTube: [SiliconWit Channel](https://www.youtube.com/@siliconwit)
@@ -39,5 +34,3 @@ Start free, and grow as your needs grow.
 - Instagram: [SiliconWit on Instagram](https://www.instagram.com/siliconwit/)
 - Twitter: [SiliconWit on Twitter](https://www.twitter.com/siliconwit)
 - TikTok: [SiliconWit on TikTok](https://www.tiktok.com/@siliconwit)
-
-We envision a future where machines and minds work together for the greater good, and we advocate for safe and beneficial technology. Our commitment is to foster an environment where innovation is a force for positive change.
