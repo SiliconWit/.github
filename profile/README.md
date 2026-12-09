@@ -1,4 +1,4 @@
-# <img src="https://github.com/SiliconWit/.github/blob/master/images/SiliconWit_logo_boarder.png" alt="SiliconWit Logo" width="60" height="60"> Welcome to SiliconWit
+# <img src="https://raw.githubusercontent.com/SiliconWit/.github/master/images/siliconwit-mark.png" alt="SiliconWit" width="60" height="60"> Welcome to SiliconWit
 
 **Certainty for your operations.**
 
@@ -40,7 +40,13 @@ We also publish our [research](https://siliconwit.com/research/) openly, and the
 - Discord: [Join Us](https://discord.gg/Qv2qguMJwK)
 - YouTube: [SiliconWit Channel](https://www.youtube.com/@siliconwit)
 - Facebook: [SiliconWit on Facebook](https://www.facebook.com/siliconwit)
-- Reddit: [r/SiliconWit](https://www.reddit.com/r/SiliconWit/)
+- Reddit: [u/SiliconWit](https://www.reddit.com/user/SiliconWit)
 - Instagram: [SiliconWit on Instagram](https://www.instagram.com/siliconwit/)
-- Twitter: [SiliconWit on Twitter](https://www.twitter.com/siliconwit)
+- X: [SiliconWit on X](https://x.com/siliconwit)
 - TikTok: [SiliconWit on TikTok](https://www.tiktok.com/@siliconwit)
+- Mastodon: [@siliconwit_io@mastodon.social](https://mastodon.social/@siliconwit_io)
+- Bluesky: [SiliconWit on Bluesky](https://bsky.app/profile/siliconwit.bsky.social)
+- Substack: [siliconwit.substack.com](https://siliconwit.substack.com/)
+- Pinterest: [SiliconWit on Pinterest](https://www.pinterest.com/siliconwit/)
+- WhatsApp: [SiliconWit channel](https://whatsapp.com/channel/0029VaAQiH9GOj9l8A150H26)
+- Write to us: [siliconwit.com/contact](https://siliconwit.com/contact/)
