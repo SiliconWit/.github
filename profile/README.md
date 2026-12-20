@@ -39,7 +39,7 @@ We also publish our [research](https://siliconwit.com/research/) openly, and the
 - LinkedIn: [SiliconWit on LinkedIn](https://www.linkedin.com/company/siliconwit)
 - YouTube: [SiliconWit Channel](https://www.youtube.com/@siliconwit)
 - Facebook: [SiliconWit on Facebook](https://www.facebook.com/siliconwit)
-- WhatsApp: [SiliconWit channel](https://whatsapp.com/channel/0029VaAQiH9GOj9l8A150H26)
+- WhatsApp: [SiliconWit channel](https://www.whatsapp.com/channel/0029VaAQiH9GOj9l8A150H26)
 - Instagram: [SiliconWit on Instagram](https://www.instagram.com/siliconwit/)
 - TikTok: [SiliconWit on TikTok](https://www.tiktok.com/@siliconwit)
 - X: [SiliconWit on X](https://x.com/siliconwit)
